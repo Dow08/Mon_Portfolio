@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:11:24+00:00",
+  "generated_at": "2026-12-16T16:14:52+00:00",
   "owner": "Dow08",
   "repo_count": 10,
   "groups": {
@@ -65,7 +65,7 @@
       "featured": false,
       "status": "lab",
       "url": "https://github.com/Dow08/Infrastructure-SecOps/tree/master/nova-syndicate",
-      "updated_at": "2026-10-20T14:04:36Z"
+      "updated_at": "2026-12-16T14:31:42Z"
     },
     {
       "id": "kessel-soc-siem",
@@ -82,7 +82,7 @@
       "featured": false,
       "status": "lab",
       "url": "https://github.com/Dow08/Infrastructure-SecOps/tree/master/kessel-soc-siem",
-      "updated_at": "2026-10-20T14:04:36Z"
+      "updated_at": "2026-12-16T14:31:42Z"
     },
     {
       "id": "meet-voice-devsecops",
@@ -101,7 +101,7 @@
       "featured": false,
       "status": "lab",
       "url": "https://github.com/Dow08/Infrastructure-SecOps/tree/master/meet-voice-devsecops",
-      "updated_at": "2026-10-20T14:04:36Z"
+      "updated_at": "2026-12-16T14:31:42Z"
     },
     {
       "id": "cyber-homelab-vps",
@@ -118,7 +118,7 @@
       "featured": false,
       "status": "perso",
       "url": "https://github.com/Dow08/Infrastructure-SecOps/tree/master/cyber-homelab-vps",
-      "updated_at": "2026-10-20T14:04:36Z"
+      "updated_at": "2026-12-16T14:31:42Z"
     },
     {
       "id": "vps-osint-hermes",
@@ -136,7 +136,7 @@
       "featured": false,
       "status": "perso",
       "url": "https://github.com/Dow08/Infrastructure-SecOps/tree/master/vps-osint-hermes",
-      "updated_at": "2026-10-20T14:04:36Z"
+      "updated_at": "2026-12-16T14:31:42Z"
     },
     {
       "id": "active-directory",
@@ -153,7 +153,7 @@
       "featured": false,
       "status": "lab",
       "url": "https://github.com/Dow08/Infrastructure-SecOps/tree/master/active-directory",
-      "updated_at": "2026-10-20T14:04:36Z"
+      "updated_at": "2026-12-16T14:31:42Z"
     },
     {
       "id": "RED-SHIELD-",
